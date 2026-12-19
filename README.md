@@ -7,6 +7,12 @@ Caller audio → DeepFilterNet → Silero VAD → STT → SmartTurn V3 → LLM (
              → Sentence chunker → TTS → Caller
 ```
 
+## Demo
+
+[![Watch the demo video](docs/demo/demo-thumbnail.png)](docs/demo/demo.mp4)
+
+*Click the image to watch a two-minute voice call (with sound).*
+
 ## Architecture
 
 ![Voice agent architecture diagram](docs/excalidraw/Architecture.png)

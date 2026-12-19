@@ -12,3 +12,4 @@ __pycache__/
 *.sqlite*
 *.log
 benchmark_reports/
+docs/demo/

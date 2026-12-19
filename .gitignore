@@ -27,3 +27,4 @@ venv/
 
 # Session benchmark reports (contain conversation transcripts and patient details)
 benchmark_reports/
+docs/demo/demo-original.mp4
