@@ -7,6 +7,10 @@ Caller audio → DeepFilterNet → Silero VAD → STT → SmartTurn V3 → LLM (
              → Sentence chunker → TTS → Caller
 ```
 
+## Architecture
+
+![Voice agent architecture diagram](docs/excalidraw/Architecture.png)
+
 ## Features
 
 - **Streaming pipeline** with barge-in, semantic turn detection and phrase-by-phrase speech synthesis.
