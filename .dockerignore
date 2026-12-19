@@ -1,0 +1,14 @@
+.env
+.env.*
+*.env
+.venv/
+venv/
+env/
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.git/
+*.db
+*.sqlite*
+*.log
+benchmark_reports/

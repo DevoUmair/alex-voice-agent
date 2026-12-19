@@ -1,0 +1,29 @@
+# Environment files and sensitive secrets
+.env
+.env.fs-chatter
+.env*.local
+*.env
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+.venv/
+env/
+venv/
+
+# SQLite Database and local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and runtime artifacts
+*.log
+.cache/
+.pytest_cache/
+
+# Session benchmark reports (contain conversation transcripts and patient details)
+benchmark_reports/
